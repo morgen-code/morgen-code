@@ -32,29 +32,6 @@ Research Focus: **Active Matter & Self-Organization in Non-Equilibrium Systems**
 - 🦋 Chaotic Dynamics & Complex Systems
 - 🥇 Competitive Programming (Algorithm & Heuristic)
 
-## ⚒️ Skills
-
-### 🧠 Programming Languages
-![](https://go-skill-icons.vercel.app/api/icons?i=c,java,python,html,css,js,bash,md,latex&theme=dark)
-
-### 📖 Libraries
-![](https://go-skill-icons.vercel.app/api/icons?i=matplotlib,numpy,opencv,tensorflow&theme=dark)
-
-### 💻 Development Environment
-![](https://go-skill-icons.vercel.app/api/icons?i=anaconda,googlecolab,terminal,gitbash,wsl,ubuntu,linux,windows,jupyter&theme=dark)
-
-### 📓 Editors and IDEs
-![](https://go-skill-icons.vercel.app/api/icons?i=vscode,eclipse,idea,emacs&theme=dark)
-
-### ☁️ Tools & Services
-![](https://go-skill-icons.vercel.app/api/icons?i=git,github,obs&theme=dark)
-
-### 🎨 Design & Creative Tools
-![](https://go-skill-icons.vercel.app/api/icons?i=lightroom,premiere&theme=dark)
-
-### 🏢 Business & Collaboration
-![](https://go-skill-icons.vercel.app/api/icons?i=notion,slack,teams,outlook,onedrive,powerpoint,word,excel,zen,reddit&theme=dark)
-
 
 ## 📊 Stats
 
